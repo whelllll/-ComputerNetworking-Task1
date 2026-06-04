@@ -1,0 +1,110 @@
+[2026-05-31 10:54:52.656] 服务器已启动，等client连入
+[2026-05-31 10:55:21.921] 发送 Initialization: N=20
+[2026-05-31 10:55:21.927] 有人连上了！来自('127.0.0.1', 47220)
+[2026-05-31 10:55:21.945] 收到初始化请求，n=20
+[2026-05-31 10:55:21.958] 收到 Agree，开始发送数据块
+[2026-05-31 10:55:21.963] 发送 Request: 块1，长度=78
+[2026-05-31 10:55:21.962] 同意了初始化！
+[2026-05-31 10:55:21.991] 收到第1块: Alice was beginning to get very tired of sitting by her sister on the bank, an
+[2026-05-31 10:55:22.005] 收到第1块: na ,knab eht no retsis reh yb gnittis fo derit yrev teg ot gninnigeb saw ecilA
+[2026-05-31 10:55:22.005] 发送 Request: 块2，长度=56
+[2026-05-31 10:55:22.005] 已发回第1块
+[2026-05-31 10:55:22.034] 收到第2块: d of having nothing to do. Once or twice she had peeped 
+[2026-05-31 10:55:22.049] 收到第2块:  depeep dah ehs eciwt ro ecnO .od ot gnihton gnivah fo d
+[2026-05-31 10:55:22.050] 发送 Request: 块3，长度=120
+[2026-05-31 10:55:22.049] 已发回第2块
+[2026-05-31 10:55:22.076] 收到第3块: into the book her sister was reading, but it had no pictures or conversations in it, "and what is the use of a book," th
+[2026-05-31 10:55:22.087] 收到第3块: ht ",koob a fo esu eht si tahw dna" ,ti ni snoitasrevnoc ro serutcip on dah ti tub ,gnidaer saw retsis reh koob eht otni
+[2026-05-31 10:55:22.091] 发送 Request: 块4，长度=112
+[2026-05-31 10:55:22.090] 已发回第3块
+[2026-05-31 10:55:22.117] 收到第4块: ought Alice, "without pictures or conversations?"
+
+So she was considering in her own mind, as well as she could,
+[2026-05-31 10:55:22.136] 收到第4块: ,dluoc ehs sa llew sa ,dnim nwo reh ni gniredisnoc saw ehs oS
+
+"?snoitasrevnoc ro serutcip tuohtiw" ,ecilA thguo
+[2026-05-31 10:55:22.138] 发送 Request: 块5，长度=107
+[2026-05-31 10:55:22.134] 已发回第4块
+[2026-05-31 10:55:22.186] 收到第5块:  whether the pleasure of making a daisy-chain would be worth the trouble of getting up and picking the dais
+[2026-05-31 10:55:22.197] 收到第5块: siad eht gnikcip dna pu gnitteg fo elbuort eht htrow eb dluow niahc-ysiad a gnikam fo erusaelp eht rehtehw 
+[2026-05-31 10:55:22.202] 发送 Request: 块6，长度=85
+[2026-05-31 10:55:22.201] 已发回第5块
+[2026-05-31 10:55:22.231] 收到第6块: ies, when suddenly a White Rabbit with pink eyes ran close by her.
+
+There was nothing
+[2026-05-31 10:55:22.246] 收到第6块: gnihton saw erehT
+
+.reh yb esolc nar seye knip htiw tibbaR etihW a ylneddus nehw ,sei
+[2026-05-31 10:55:22.247] 发送 Request: 块7，长度=76
+[2026-05-31 10:55:22.246] 已发回第6块
+[2026-05-31 10:55:22.273] 收到第7块:  so very remarkable in that; nor did Alice think it so very much out of the 
+[2026-05-31 10:55:22.288] 收到第7块:  eht fo tuo hcum yrev os ti kniht ecilA did ron ;taht ni elbakramer yrev os 
+[2026-05-31 10:55:22.289] 发送 Request: 块8，长度=189
+[2026-05-31 10:55:22.287] 已发回第7块
+[2026-05-31 10:55:22.317] 收到第8块: way to hear the Rabbit say to itself, "Oh dear! Oh dear! I shall be late!" But when the Rabbit actually took a watch out of its waistcoat-pocket, and looked at it, and then hurried on, Alic
+[2026-05-31 10:55:22.330] 收到第8块: cilA ,no deirruh neht dna ,ti ta dekool dna ,tekcop-taoctsiaw sti fo tuo hctaw a koot yllautca tibbaR eht nehw tuB "!etal eb llahs I !raed hO !raed hO" ,flesti ot yas tibbaR eht raeh ot yaw
+[2026-05-31 10:55:22.334] 发送 Request: 块9，长度=72
+[2026-05-31 10:55:22.333] 已发回第8块
+[2026-05-31 10:55:22.364] 收到第9块: e started to her feet, for it flashed across her mind that she had never
+[2026-05-31 10:55:22.380] 收到第9块: reven dah ehs taht dnim reh ssorca dehsalf ti rof ,teef reh ot detrats e
+[2026-05-31 10:55:22.383] 发送 Request: 块10，长度=158
+[2026-05-31 10:55:22.380] 已发回第9块
+[2026-05-31 10:55:22.406] 收到第10块:  before seen a rabbit with either a waistcoat-pocket, or a watch to take out of it, and burning with curiosity, she ran across the field after it, and fortuna
+[2026-05-31 10:55:22.422] 收到第10块: anutrof dna ,ti retfa dleif eht ssorca nar ehs ,ytisoiruc htiw gninrub dna ,ti fo tuo ekat ot hctaw a ro ,tekcop-taoctsiaw a rehtie htiw tibbar a nees erofeb 
+[2026-05-31 10:55:22.424] 发送 Request: 块11，长度=58
+[2026-05-31 10:55:22.421] 已发回第10块
+[2026-05-31 10:55:22.449] 收到第11块: tely was just in time to see it pop down a large rabbit-ho
+[2026-05-31 10:55:22.463] 收到第11块: oh-tibbar egral a nwod pop ti ees ot emit ni tsuj saw ylet
+[2026-05-31 10:55:22.464] 发送 Request: 块12，长度=57
+[2026-05-31 10:55:22.463] 已发回第11块
+[2026-05-31 10:55:22.491] 收到第12块: le under the hedge.
+
+In another moment down went Alice af
+[2026-05-31 10:55:22.503] 收到第12块: fa ecilA tnew nwod tnemom rehtona nI
+
+.egdeh eht rednu el
+[2026-05-31 10:55:22.507] 发送 Request: 块13，长度=73
+[2026-05-31 10:55:22.506] 已发回第12块
+[2026-05-31 10:55:22.533] 收到第13块: ter it, never once considering how in the world she was to get out again.
+[2026-05-31 10:55:22.547] 收到第13块: .niaga tuo teg ot saw ehs dlrow eht ni woh gniredisnoc ecno reven ,ti ret
+[2026-05-31 10:55:22.552] 发送 Request: 块14，长度=105
+[2026-05-31 10:55:22.549] 已发回第13块
+[2026-05-31 10:55:22.577] 收到第14块: 
+
+The rabbit-hole went straight on like a tunnel for some way, and then dipped suddenly down, so suddenly
+[2026-05-31 10:55:22.591] 收到第14块: ylneddus os ,nwod ylneddus deppid neht dna ,yaw emos rof lennut a ekil no thgiarts tnew eloh-tibbar ehT
+
+
+[2026-05-31 10:55:22.595] 发送 Request: 块15，长度=109
+[2026-05-31 10:55:22.594] 已发回第14块
+[2026-05-31 10:55:22.627] 收到第15块:  that Alice had not a moment to think about stopping herself before she found herself falling down a very dee
+[2026-05-31 10:55:22.642] 收到第15块: eed yrev a nwod gnillaf flesreh dnuof ehs erofeb flesreh gnippots tuoba kniht ot tnemom a ton dah ecilA taht 
+[2026-05-31 10:55:22.643] 发送 Request: 块16，长度=179
+[2026-05-31 10:55:22.642] 已发回第15块
+[2026-05-31 10:55:22.671] 收到第16块: p well.
+
+Either the well was very deep, or she fell very slowly, for she had plenty of time as she went down to look about her and to wonder what was going to happen next. First, 
+[2026-05-31 10:55:22.688] 收到第16块:  ,tsriF .txen neppah ot gniog saw tahw rednow ot dna reh tuoba kool ot nwod tnew ehs sa emit fo ytnelp dah ehs rof ,ylwols yrev llef ehs ro ,peed yrev saw llew eht rehtiE
+
+.llew p
+[2026-05-31 10:55:22.688] 发送 Request: 块17，长度=56
+[2026-05-31 10:55:22.687] 已发回第16块
+[2026-05-31 10:55:22.713] 收到第17块: she tried to look down and make out what she was coming 
+[2026-05-31 10:55:22.729] 收到第17块:  gnimoc saw ehs tahw tuo ekam dna nwod kool ot deirt ehs
+[2026-05-31 10:55:22.729] 发送 Request: 块18，长度=193
+[2026-05-31 10:55:22.728] 已发回第17块
+[2026-05-31 10:55:22.754] 收到第18块: to, but it was too dark to see anything. Then she looked at the sides of the well, and noticed that they were filled with cupboards and book-shelves; here and there she saw maps and pictures hu
+[2026-05-31 10:55:22.771] 收到第18块: uh serutcip dna spam was ehs ereht dna ereh ;sevlehs-koob dna sdraobpuc htiw dellif erew yeht taht deciton dna ,llew eht fo sedis eht ta dekool ehs nehT .gnihtyna ees ot krad oot saw ti tub ,ot
+[2026-05-31 10:55:22.771] 发送 Request: 块19，长度=100
+[2026-05-31 10:55:22.770] 已发回第18块
+[2026-05-31 10:55:22.793] 收到第19块: ng upon pegs. She took down a jar from one of the shelves as she passed; it was labelled "ORANGE MAR
+[2026-05-31 10:55:22.807] 收到第19块: RAM EGNARO" dellebal saw ti ;dessap ehs sa sevlehs eht fo eno morf raj a nwod koot ehS .sgep nopu gn
+[2026-05-31 10:55:22.807] 发送 Request: 块20，长度=186
+[2026-05-31 10:55:22.808] 已发回第19块
+[2026-05-31 10:55:22.839] 收到第20块: MALADE", but to her great disappointment it was empty. She did not like to drop the jar for fear of killing somebody, so managed to put it into one of the cupboards as she fell past it.
+
+[2026-05-31 10:55:22.854] 收到第20块: 
+.ti tsap llef ehs sa sdraobpuc eht fo eno otni ti tup ot deganam os ,ydobemos gnillik fo raef rof raj eht pord ot ekil ton did ehS .ytpme saw ti tnemtnioppasid taerg reh ot tub ,"EDALAM
+[2026-05-31 10:55:22.859] 反转文件已输出
+[2026-05-31 10:55:22.854] 已发回第20块
+[2026-05-31 10:55:22.880] 完成，共处理20块
