@@ -1,9 +1,7 @@
 import socket
-import struct
 import threading
 import time
-from protocol import recv_exact, HEADER_SIZE, pack_agree, pack_reverse_answer, log
-HEADER_FMT = "!BI"  # type and length
+from protocol import recv_exact, HEADER_SIZE, pack_agree, pack_reverse_answer, log, unpack_header
 server = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 server.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
 server.bind(('0.0.0.0',6666))
@@ -14,7 +12,7 @@ def handle_client(conn, addr):
 
 
     header = recv_exact(conn, HEADER_SIZE)
-    typ,n = struct.unpack(HEADER_FMT, header)
+    typ, n = unpack_header(header)
     log(f"[{tid}] 收到初始化请求，n={n}")
 
     conn.sendall(pack_agree())
@@ -22,7 +20,7 @@ def handle_client(conn, addr):
 
     for i in range(n):
         header = recv_exact(conn, HEADER_SIZE)
-        typ, length = struct.unpack(HEADER_FMT, header)
+        typ, length = unpack_header(header)
         data = recv_exact(conn, length)
         log(f"[{tid}] 收到第{i+1}块: {data.decode('utf-8')}")
 

@@ -1,7 +1,6 @@
 import socket
-import struct
-import random,sys,os
-from protocol import pack_initialization, pack_reverse_request, recv_exact, HEADER_SIZE, is_agree, log
+import random, sys, os
+from protocol import pack_initialization, pack_reverse_request, recv_exact, HEADER_SIZE, is_agree, log, unpack_header
 
 def generate_chunks(file_size, lmin, lmax, seed):
     random.seed(seed)
@@ -58,14 +57,14 @@ for i,chunk_len in enumerate(chunks):
     client.sendall(pack_reverse_request(chunk_data))
 
     header = recv_exact(client, HEADER_SIZE)
-    typ, length = struct.unpack("!BI", header)
+    typ, length = unpack_header(header)
     reply = recv_exact(client, length)
     reversed_parts.append(reply)
     log(f"收到第{i+1}块: {reply.decode()}")
 
 
 # 拼成完整反转文件，输出名从输入文件名派生
-full_reversed = b"".join(reversed_parts)
+full_reversed = b"".join(reversed(reversed_parts))
 out_name = os.path.splitext(input_file)[0] + "_reversed.txt"
 with open(out_name, "wb") as f:
     f.write(full_reversed)
