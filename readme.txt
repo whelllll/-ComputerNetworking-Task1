@@ -11,8 +11,8 @@
 2. 文件清单
 -----------
   protocol.py           — 共享协议模块（4种报文的封装/解析 + 日志）
-  reversetcpserver.py 或 server.py   — TCP Server 端程序
-  reversetcpclient.py 或 client.py   — TCP Client 端程序
+  server.py   — TCP Server 端程序
+  client.py   — TCP Client 端程序
   test_input.txt        — 测试用英文 ASCII 输入文件
 
 3. 启动方式
@@ -44,7 +44,7 @@
 4. 输出文件
 -----------
   run_log.txt        — 运行日志（含每次收发的精确时间戳，与 Wireshark 对照）
-  reversed_output.txt — 完整反转后的输出文件
+  <input_file>_reversed.txt — 完整反转后的输出文件
 
 5. 自定义协议说明
 -----------------

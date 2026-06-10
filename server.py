@@ -1,36 +1,46 @@
 import socket
 import threading
-import time
-from protocol import recv_exact, HEADER_SIZE, pack_agree, pack_reverse_answer, log, unpack_header
+from protocol import (recv_exact, HEADER_SIZE, pack_agree, pack_reverse_answer,
+                      log, unpack_header, TYPE_INIT, TYPE_REQUEST)
 server = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 server.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
-server.bind(('0.0.0.0',6666))
+server.bind(('0.0.0.0', 6666))
 
 def handle_client(conn, addr):
-    tid = threading.current_thread().name  # 当前线程名，用于区分不同客户端
-    log(f"[{tid}] 有人连上了！来自{addr}")
+    tid = threading.current_thread().name
+    log(f"[{tid}] 来自 {addr} 已连接")
 
-
-    header = recv_exact(conn, HEADER_SIZE)
-    typ, n = unpack_header(header)
-    log(f"[{tid}] 收到初始化请求，n={n}")
-
-    conn.sendall(pack_agree())
-    log(f"[{tid}] 同意了初始化！")
-
-    for i in range(n):
+    try:
         header = recv_exact(conn, HEADER_SIZE)
-        typ, length = unpack_header(header)
-        data = recv_exact(conn, length)
-        log(f"[{tid}] 收到第{i+1}块: {data.decode('utf-8')}")
+        typ, n = unpack_header(header)
+        if typ != TYPE_INIT:
+            log(f"[{tid}] 错误：首报文类型应为 0x01，收到 0x{typ:02x}")
+            conn.close()
+            return
+        log(f"[{tid}] 收到初始化请求，n={n}")
 
-        reversed_data = data[::-1]
-        time.sleep(0.3)  # 模拟处理耗时，让多线程并发效果在日志里更明显
-        conn.sendall(pack_reverse_answer(reversed_data))
-        log(f"[{tid}] 已发回第{i+1}块")
+        conn.sendall(pack_agree())
+        log(f"[{tid}] 已发送 Agree")
 
-    log(f"[{tid}] 完成，共处理{n}块")
-    conn.close()
+        for i in range(n):
+            header = recv_exact(conn, HEADER_SIZE)
+            typ, length = unpack_header(header)
+            if typ != TYPE_REQUEST:
+                log(f"[{tid}] 错误：期望 reverseRequest(0x03)，收到 0x{typ:02x}")
+                conn.close()
+                return
+            data = recv_exact(conn, length)
+            log(f"[{tid}] 收到第 {i + 1} 块: {data.decode()}")
+
+            reversed_data = data[::-1]
+            conn.sendall(pack_reverse_answer(reversed_data))
+            log(f"[{tid}] 已发回第 {i + 1} 块")
+
+        log(f"[{tid}] 完成，共处理 {n} 块")
+    except (ConnectionError, OSError) as e:
+        log(f"[{tid}] 连接异常断开: {e}")
+    finally:
+        conn.close()
 
 
 #主程序

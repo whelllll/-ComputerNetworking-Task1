@@ -28,20 +28,14 @@ def pack_reverse_request(data):
 def pack_reverse_answer(data):
     return struct.pack(HEADER_FMT, TYPE_ANSWER, len(data)) + data
 
-def unpack_initialization(data):
-    typ, n = struct.unpack(HEADER_FMT, data[:HEADER_SIZE])
-    return n
+def unpack_header(data):
+    """解包5字节头部，返回 (type, length)"""
+    return struct.unpack(HEADER_FMT, data[:HEADER_SIZE])
 
 def is_agree(data):
-    return data[0] == TYPE_AGREE
-
-def unpack_reverse_request(data):
-    typ, length = struct.unpack(HEADER_FMT, data[:HEADER_SIZE])
-    return data[HEADER_SIZE:HEADER_SIZE + length]
-
-def unpack_reverse_answer(data):
-    typ, length = struct.unpack(HEADER_FMT, data[:HEADER_SIZE])
-    return data[HEADER_SIZE:HEADER_SIZE + length]
+    """校验 agree 报文：Type 必须是 0x02，Length 必须是 0"""
+    typ, length = unpack_header(data)
+    return typ == TYPE_AGREE and length == 0
 
 def recv_exact(sock,n):
     buf = b""#空字节
