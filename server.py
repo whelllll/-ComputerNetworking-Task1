@@ -29,6 +29,10 @@ def handle_client(conn, addr):
                 log(f"[{tid}] 错误：期望 reverseRequest(0x03)，收到 0x{typ:02x}")
                 conn.close()
                 return
+            if length > 10 * 1024 * 1024:  # 拒绝超过 10MB 的声明长度
+                log(f"[{tid}] 错误：声明的数据块长度 {length} 超过上限 10MB，断开")
+                conn.close()
+                return
             data = recv_exact(conn, length)
             log(f"[{tid}] 收到第 {i + 1} 块: {data.decode()}")
 

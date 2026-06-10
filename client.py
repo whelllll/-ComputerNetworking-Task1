@@ -21,10 +21,14 @@ if len(sys.argv) != 7:
     sys.exit(1)
 
 server_ip = sys.argv[1]
-server_port = int(sys.argv[2])
-lmin = int(sys.argv[3])
-lmax = int(sys.argv[4])
-seed = int(sys.argv[5])
+try:
+    server_port = int(sys.argv[2])
+    lmin = int(sys.argv[3])
+    lmax = int(sys.argv[4])
+    seed = int(sys.argv[5])
+except ValueError:
+    print("错误：端口、Lmin、Lmax、seed 必须是整数")
+    sys.exit(1)
 input_file = sys.argv[6]
 
 if lmin <= 0 or lmax <= 0 or lmin > lmax:
